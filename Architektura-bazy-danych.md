@@ -1,1 +1,1 @@
-![](https://github.com/piotrowskialek/PIK-WebApp/blob/master/Selection_001.png)
+![](https://github.com/lsmigiel/PIK-WebApp-Doc-Resources/blob/master/architektura.png)
