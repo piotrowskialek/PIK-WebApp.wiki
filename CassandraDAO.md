@@ -1,4 +1,5 @@
 Jest beanem i to nawet dobrze wstrzykiwanym, można @Autowirować.
+
 `
 public void saveLatest(Latest latest); do zapisywania pojedynczego POJO.
 
