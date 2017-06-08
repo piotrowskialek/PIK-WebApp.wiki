@@ -11,3 +11,5 @@ gdzie:
 `List<Rate> predictRatesPolynomial (List<Rate> rates, long begin, long end, int power)`
 
 `power` - stopień wielomianu, którym jest przybliżana funkcja
+
+Funkcje zwracają listę obiektów `Rate`. Klasa Rate przechowuje informacje o timestampie i cenie waluty w danym timestampie.
