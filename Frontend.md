@@ -15,4 +15,6 @@ Wykres jest interaktywny i umożliwia podglądanie wartości,możliwe jest takż
 Strona korzysta z technologii ReactJS i jest połączona na komponenty: Input,Layout oraz ChartComponent. Strona automatycznie odświeża swój stan w momencie wprowadzenia danych, a dzięki zaletą Reacta i jego wirutualnemu DOMowi, odświeżane są tylko elementy, które zostały zmienione.
 
 Poniżej screeny z aplikacji:
-![](https://ibb.co/eZPAna)
+![](https://github.com/piotrowskialek/PIK-WebApp/blob/master/screen.jpg)
+![](https://github.com/piotrowskialek/PIK-WebApp/blob/master/screen2.png)
+
