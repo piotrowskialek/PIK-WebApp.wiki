@@ -1,10 +1,11 @@
 Uruchamianie:
 
-### `cd front/peakadvisor`
+### `cd src/main/webapp`
 ### `npm install webpack -g`
 ### `npm install`
 ### `webpack`
-### `google-chrome index.html`
+
+Naetępnie frontend zostanie uruchomiony przez Springa.
 
 Frontend aplikacji jest oparty o framework JavaScriptu ReacjJS. Pobiera ona dane za pomocą RESTApi wystawionego przez serwer aplikacji. 
 Interfejs użytkownika zapewnia korzystanie z funkcjonalności serwera, takich jak wizualizacja danych historycznych dotyczących walut, a także umożliwia wyświetlanie predykowanych wartości walut dla zadanego okresu czasu.
