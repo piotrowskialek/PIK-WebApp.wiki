@@ -1,8 +1,8 @@
 W projekcie uczestniczyły 4 osoby o następującym podziale obowiązków:
-Sylwia Błach => predykcja, integracja
-Aleksander Piotrowski => baza danych, integracja
-Bartłomiej Boczek => frontend, integracja
-Łukasz Śmigielski => backend, integracja
+*Sylwia Błach => predykcja, integracja
+*Aleksander Piotrowski => baza danych, integracja
+*Bartłomiej Boczek => frontend, integracja
+*Łukasz Śmigielski => backend, integracja
 
 
 Łączna liczba commitów to 185, a estymowany ogólny czas pracy to 200 godzin.
