@@ -9,5 +9,6 @@ W projekcie uczestniczyły 4 osoby o następującym podziale obowiązków:
 Ilość commitów dla poszczególnych osób na podstawie statystyk z Githuba:
 ![](https://github.com/piotrowskialek/PIK-WebApp/blob/master/screen3.jpg)
 
-Oszacowanie ilości linii kodu:
+Oszacowanie ilości linii kodu:\\
 Bartłomiej Boczek - 700 
+Łukasz Śmigielski  - 150 (nie licząc POJO reprezentującego rekord z walutami w bazie)
